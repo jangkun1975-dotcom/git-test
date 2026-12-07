@@ -12,3 +12,9 @@ git add 파일명
 # 저장소에 커밋
 git commit -m "새 파일 추가"
 ```
+
+## 브랜치(분기) 작업
+
+```sh
+git branch -b dev
+```
